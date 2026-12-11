@@ -5,19 +5,19 @@ Origin: metalsandbox
 Label: rakuno-apt-apps
 Suite: stable
 Codename: stable
-Date: Thu, 10 Dec 2026 18:53:31 +0000
+Date: Fri, 11 Dec 2026 20:04:26 +0000
 Architectures: amd64 arm64
 Components: main
 Description: Rakuno apps and Debian packages
 SHA256:
- e8590dda525a608ef3d2c1d261af67af39f2f4ba5969542652aec582caa09e6c             4404 main/binary-amd64/Packages
- 35e655aea46585d1bbf4e0408a5a76177acabf8a349dc0ae5969b3e858c87abc             1237 main/binary-amd64/Packages.gz
- f576b064fa338209872afbc5f439d7bf1978f04aa34a1af009a9bbeaa02fcc77             3521 main/binary-arm64/Packages
- 51caa8858e49eba48b6d720a5f0852ca1983b24b911acf22dad68ed2cf57a9ee              920 main/binary-arm64/Packages.gz
+ e764ae64d13977416c597c58af55749687cc9194c40338bb6a87286f2a28f7c2             4969 main/binary-amd64/Packages
+ a4d2d2532b6f4d57dc2364c1414f9727772dba87277f7bb3b07e82e6252c0254             1290 main/binary-amd64/Packages.gz
+ 8aa0bbd365c93827ff9ee414aff6bf839ba4d50ec5543adde3201f91dde422fc             4086 main/binary-arm64/Packages
+ 25024b66577c9c4cddd627d99424c0ff20e0424f846e6a8e09b17494c7be0d31              979 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQRqyxVe0cfVFfPgMnk+cwaJIER+VgUCaxr1ZwAKCRA+cwaJIER+
-VrKrAQCutfgJ1FwUTUkCKd7UQQPre/FnbyfH/WWrA6llWu81MgD/SRusi7kEq5uH
-bdXJsKwm76nYWCFNiSI263vxkdBliws=
-=uH9r
+iHUEARYIAB0WIQRqyxVe0cfVFfPgMnk+cwaJIER+VgUCaxxXiQAKCRA+cwaJIER+
+VuKrAQCskR0/onTakYaMGan8CnIky3TxmRZhD+34eCfrnmkOtQD+ML2S2MsrnqxN
+JDFt+aHx1BMcqNdSDlqTQ/4E+loxbwk=
+=ZcjL
 -----END PGP SIGNATURE-----
