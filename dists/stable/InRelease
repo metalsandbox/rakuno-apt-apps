@@ -5,7 +5,7 @@ Origin: metalsandbox
 Label: rakuno-apt-apps
 Suite: stable
 Codename: stable
-Date: Fri, 18 Dec 2026 10:00:54 +0000
+Date: Sat, 19 Dec 2026 09:37:30 +0000
 Architectures: amd64 arm64
 Components: main
 Description: Rakuno apps and Debian packages
@@ -16,8 +16,8 @@ SHA256:
  25024b66577c9c4cddd627d99424c0ff20e0424f846e6a8e09b17494c7be0d31              979 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQRqyxVe0cfVFfPgMnk+cwaJIER+VgUCayUElwAKCRA+cwaJIER+
-VsLfAQDScqMDbAGxbqlUGdwcFMfXCgPR/wR2UKodx5DVKLl2IQEAuCMX6w2nK763
-R59X2BSXP23IchbeJMknBwbh4yygvQ8=
-=5QIY
+iHUEARYIAB0WIQRqyxVe0cfVFfPgMnk+cwaJIER+VgUCayZQkAAKCRA+cwaJIER+
+Vge+AQDG1iIX7V9ts5y9gih6WcZbeLk451jI9x7GTWcD4CnrYgD9HAs+j+0Snnbz
+Ps1JTQlUKsTGUOJ9oBww80VvbpvbqAI=
+=CUqj
 -----END PGP SIGNATURE-----
