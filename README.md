@@ -79,7 +79,7 @@ python3 scripts/verify.py
 
 Actions 在 main 更新、每天定时和手动触发时构建，构建验证成功后自动发布。无新版时仍刷新签名索引。GitHub 定时任务可能延迟，长期无活动的公开仓库可能停用定时任务。Pages 及 gh-pages 产物均公开。失败时保留上一次 Pages 部署。
 
-打包脚本为 MIT，ddns-go 及随包版权文件遵循上游 MIT 许可。
+本仓库的原创打包脚本使用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE) 许可证；ddns-go、Flashtool、上游打包材料及随包版权文件保持各自上游许可。
 
 ## 扩展应用
 
