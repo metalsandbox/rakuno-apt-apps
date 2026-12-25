@@ -2,12 +2,12 @@ Origin: metalsandbox
 Label: rakuno-apt-apps
 Suite: stable
 Codename: stable
-Date: Thu, 24 Dec 2026 10:54:02 +0000
+Date: Fri, 25 Dec 2026 11:03:12 +0000
 Architectures: amd64 arm64
 Components: main
 Description: Rakuno apps and Debian packages
 SHA256:
- a09e868fdc9fdf280a388c6c29e18c3d03b39bb2f065877f7c000c7cbf746a2a             5534 main/binary-amd64/Packages
- 78befc2dfbe40c61b59879bed846dd1652068a56a7a1305b6e00ef7ced0b78ca             1347 main/binary-amd64/Packages.gz
- d10b474f45dab4cec0a091f7369078a87cd790d345a4087efd3692be78215706             4651 main/binary-arm64/Packages
- 62cc115669e84651154c2c1db18f64ce13707cc50e8cf71dc216671ef29b1c97             1035 main/binary-arm64/Packages.gz
+ 12bddd0c12848181ea34ea10537e06722e8e82e8467cd0575cc959b24757155b             6099 main/binary-amd64/Packages
+ ce25a874fbe81641dadf6f95cdd0c2aead88ff6790fd71f011f349c2bdee2d94             1405 main/binary-amd64/Packages.gz
+ e259b0a153ba599d1d6277beddcdfb3de052fe529170ed0bd6a8771f940943c0             5216 main/binary-arm64/Packages
+ 805321f6a86456ffb7f0be115565a6a2d56445ad6688d6af0d6d654024ae5a33             1091 main/binary-arm64/Packages.gz
