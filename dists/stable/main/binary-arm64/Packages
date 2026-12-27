@@ -118,6 +118,21 @@ Filename: pool/main/d/ddns-go/ddns-go_6.18.4-1_arm64.deb
 Size: 3505728
 SHA256: 42cf626ea7640574905358aea2392c1ac681c77d07867628072afac756afa92d
 
+Package: ddns-go
+Version: 6.18.5-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: metalsandbox <metalsandbox@users.noreply.github.com>
+Depends: ca-certificates, systemd (>= 245)
+Homepage: https://github.com/jeessy2/ddns-go
+Description: Simple dynamic DNS client
+ Upstream ddns-go binary packaged with a sandboxed systemd service.
+ Configuration listens on localhost:9876 and is retained across removal.
+Filename: pool/main/d/ddns-go/ddns-go_6.18.5-1_arm64.deb
+Size: 3505552
+SHA256: cc37868724251a7e875d7816e7fa8ef9fe2a7a1ded02753990f5cabd5d59ca99
+
 Package: xperia-flashtool-data
 Version: 20230102-1rakuno1
 Section: devel
