@@ -2,7 +2,7 @@ Origin: metalsandbox
 Label: rakuno-apt-apps
 Suite: stable
 Codename: stable
-Date: Mon, 28 Dec 2026 12:22:55 +0000
+Date: Tue, 29 Dec 2026 11:36:13 +0000
 Architectures: amd64 arm64
 Components: main
 Description: Rakuno apps and Debian packages
