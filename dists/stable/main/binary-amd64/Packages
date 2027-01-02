@@ -134,6 +134,21 @@ Size: 3939962
 SHA256: 4d48af6f74c1ba895d18c0f7eceffe4f073b2fe6ef13f86099097494e876f57a
 
 Package: ddns-go
+Version: 7.0.10-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: metalsandbox <metalsandbox@users.noreply.github.com>
+Depends: ca-certificates, systemd (>= 245)
+Homepage: https://github.com/jeessy2/ddns-go
+Description: Simple dynamic DNS client
+ Upstream ddns-go binary packaged with a sandboxed systemd service.
+ Configuration listens on localhost:9876 and is retained across removal.
+Filename: pool/main/d/ddns-go/ddns-go_7.0.10-1_amd64.deb
+Size: 4293384
+SHA256: c1d70dde54143581b59611a4ff1e6e3dbf8b089b6bcb800bf148e98e9c32e79e
+
+Package: ddns-go
 Version: 7.0.2-1
 Section: net
 Priority: optional
